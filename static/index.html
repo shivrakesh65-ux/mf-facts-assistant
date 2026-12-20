@@ -1,0 +1,141 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>MF Facts Assistant · HDFC Mutual Fund schemes</title>
+<style>
+  :root{
+    --bg:#f6f7f9; --card:#ffffff; --ink:#1c2430; --muted:#5f6b7a; --line:#e3e7ec;
+    --accent:#0f8a6c; --accent-soft:#e6f4ef; --warn:#8a5a00; --warn-soft:#fff6e0;
+    --refuse:#7a3e9d; --refuse-soft:#f4ecf9; --radius:14px;
+    font-family: ui-sans-serif, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+  }
+  *{box-sizing:border-box}
+  body{margin:0;background:var(--bg);color:var(--ink);font-size:15px;line-height:1.5}
+  .wrap{max-width:760px;margin:0 auto;padding:20px 16px 120px}
+  header{display:flex;align-items:center;gap:12px;margin-bottom:14px}
+  .logo{width:38px;height:38px;border-radius:10px;background:var(--accent);display:grid;place-items:center;color:#fff;font-weight:700}
+  h1{font-size:18px;margin:0}
+  .sub{color:var(--muted);font-size:13px}
+  .disclaimer{display:flex;gap:10px;align-items:center;background:var(--warn-soft);color:var(--warn);
+    border:1px solid #f1dfb0;border-radius:10px;padding:9px 12px;font-weight:600;font-size:14px;margin-bottom:16px}
+  .card{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:18px}
+  .welcome h2{font-size:16px;margin:0 0 6px}
+  .welcome p{margin:0 0 12px;color:var(--muted)}
+  .schemes{display:flex;flex-wrap:wrap;gap:6px;margin:0 0 14px}
+  .schemes a{font-size:12px;text-decoration:none;color:var(--ink);background:var(--bg);border:1px solid var(--line);
+    border-radius:999px;padding:4px 10px}
+  .schemes a:hover{border-color:var(--accent);color:var(--accent)}
+  .label{font-size:12px;text-transform:uppercase;letter-spacing:.06em;color:var(--muted);margin-bottom:6px}
+  .examples{display:grid;gap:8px}
+  .examples button{text-align:left;background:var(--accent-soft);border:1px solid #cfe8df;color:#0b5d49;
+    border-radius:10px;padding:10px 12px;font:inherit;cursor:pointer}
+  .examples button:hover{border-color:var(--accent)}
+  #chat{display:flex;flex-direction:column;gap:12px;margin-top:16px}
+  .msg{max-width:88%;padding:12px 14px;border-radius:var(--radius);white-space:pre-wrap}
+  .user{align-self:flex-end;background:var(--ink);color:#fff;border-bottom-right-radius:4px}
+  .bot{align-self:flex-start;background:var(--card);border:1px solid var(--line);border-bottom-left-radius:4px}
+  .bot.refusal_advice,.bot.refusal_pii{background:var(--refuse-soft);border-color:#e4d3ef}
+  .bot.performance,.bot.out_of_scope,.bot.not_found,.bot.clarify{background:#f8fafc}
+  .tag{display:inline-block;font-size:11px;font-weight:600;border-radius:6px;padding:1px 7px;margin-bottom:6px;
+    background:var(--accent-soft);color:#0b5d49}
+  .refusal_advice .tag,.refusal_pii .tag{background:#ead9f5;color:var(--refuse)}
+  .src{margin-top:10px;padding-top:8px;border-top:1px dashed var(--line);font-size:13px}
+  .src a{color:var(--accent);word-break:break-all}
+  .foot{color:var(--muted);font-size:12px;margin-top:2px}
+  form{position:fixed;left:0;right:0;bottom:0;background:linear-gradient(transparent,var(--bg) 30%);padding:18px 16px 16px}
+  .bar{max-width:760px;margin:0 auto;display:flex;gap:8px;background:var(--card);border:1px solid var(--line);
+    border-radius:999px;padding:6px 6px 6px 16px;box-shadow:0 4px 18px rgba(20,30,40,.06)}
+  .bar input{flex:1;border:0;outline:0;font:inherit;background:transparent}
+  .bar button{border:0;background:var(--accent);color:#fff;border-radius:999px;padding:8px 18px;font:inherit;font-weight:600;cursor:pointer}
+  .bar button:disabled{opacity:.5;cursor:default}
+  .hint{max-width:760px;margin:6px auto 0;text-align:center;color:var(--muted);font-size:11.5px}
+  .typing{color:var(--muted);font-style:italic}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header>
+    <div class="logo">MF</div>
+    <div>
+      <h1>Mutual Fund Facts Assistant</h1>
+      <div class="sub">HDFC Mutual Fund · 5 schemes · official AMC, AMFI &amp; SEBI sources only</div>
+    </div>
+  </header>
+
+  <div class="disclaimer" role="note">⚠️ Facts-only. No investment advice.</div>
+
+  <section class="card welcome">
+    <h2>Welcome 👋</h2>
+    <p>Ask me factual questions such as expense ratio, exit load, minimum SIP, lock-in, riskometer, benchmark or how to download statements. Every answer is up to 3 sentences, with one official source link and the date it was last updated.</p>
+    <div class="label">Schemes covered</div>
+    <div class="schemes" id="schemes"></div>
+    <div class="label">Try an example</div>
+    <div class="examples">
+      <button type="button">What is the expense ratio of HDFC Mid Cap Fund?</button>
+      <button type="button">What is the lock-in period of HDFC ELSS Tax Saver Fund?</button>
+      <button type="button">How do I download my capital gains statement?</button>
+    </div>
+  </section>
+
+  <div id="chat" aria-live="polite"></div>
+</div>
+
+<form id="f" autocomplete="off">
+  <div class="bar">
+    <input id="q" maxlength="500" placeholder="Ask a factual question about these schemes…" aria-label="Your question" />
+    <button id="send" type="submit">Ask</button>
+  </div>
+  <div class="hint">Please don't enter PAN, Aadhaar, account numbers, OTPs, email or phone numbers. Questions are not stored.</div>
+</form>
+
+<script>
+const chat = document.getElementById('chat');
+const input = document.getElementById('q');
+const send = document.getElementById('send');
+const LABELS = {answer:'Fact', refusal_advice:'Facts only', refusal_pii:'Privacy', performance:'Performance',
+  out_of_scope:'Out of scope', clarify:'Clarify', not_found:'Not found', greeting:'Hello'};
+
+function el(tag, cls, text){ const e=document.createElement(tag); if(cls) e.className=cls; if(text!==undefined) e.textContent=text; return e; }
+
+function addUser(text){ chat.appendChild(el('div','msg user',text)); scroll(); }
+function scroll(){ window.scrollTo({top: document.body.scrollHeight, behavior:'smooth'}); }
+
+function addBot(r){
+  const box = el('div', 'msg bot ' + r.type);
+  box.appendChild(el('div','tag', LABELS[r.type] || 'Info'));
+  box.appendChild(el('div','', r.answer));
+  const src = el('div','src');
+  src.appendChild(document.createTextNode('Source: '));
+  const a = el('a','', r.source_title || r.source_url);
+  a.href = r.source_url; a.target = '_blank'; a.rel = 'noopener noreferrer';
+  src.appendChild(a);
+  src.appendChild(el('div','foot', r.footer));
+  box.appendChild(src);
+  chat.appendChild(box); scroll();
+}
+
+async function ask(text){
+  text = text.trim(); if(!text) return;
+  addUser(text); input.value=''; send.disabled=true;
+  const wait = el('div','msg bot typing','Checking official sources…'); chat.appendChild(wait); scroll();
+  try{
+    const res = await fetch('/api/ask', {method:'POST', headers:{'Content-Type':'application/json'}, body: JSON.stringify({question:text})});
+    wait.remove();
+    if(!res.ok){ const d = await res.json().catch(()=>({})); addBot({type:'clarify', answer: d.detail && typeof d.detail==='string' ? d.detail : 'Sorry, something went wrong. Please try again.', source_url:'https://www.amfiindia.com/investor', footer:''}); }
+    else addBot(await res.json());
+  }catch(e){ wait.remove(); addBot({type:'clarify', answer:'Network error. Please try again.', source_url:'https://www.amfiindia.com/investor', footer:''}); }
+  send.disabled=false; input.focus();
+}
+
+document.getElementById('f').addEventListener('submit', e => { e.preventDefault(); ask(input.value); });
+document.querySelectorAll('.examples button').forEach(b => b.addEventListener('click', () => ask(b.textContent)));
+
+fetch('/api/meta').then(r=>r.json()).then(m=>{
+  const box = document.getElementById('schemes');
+  m.schemes.forEach(s=>{ const a=el('a','',s.name.replace('HDFC ','')); a.href=s.official_url; a.target='_blank'; a.rel='noopener noreferrer'; a.title=s.category; box.appendChild(a); });
+}).catch(()=>{});
+</script>
+</body>
+</html>

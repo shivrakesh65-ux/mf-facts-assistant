@@ -1,0 +1,696 @@
+{
+  "corpus_version": "seed-2026-12-19",
+  "generated_from": "official hdfcfund.com pages, KIMs and AMFI/SEBI investor pages",
+  "chunks": [
+    {
+      "id": "hdfc-mid-cap:category",
+      "kind": "fact",
+      "scheme_id": "hdfc-mid-cap",
+      "attribute": "category",
+      "text": "HDFC Mid Cap Fund is an open-ended equity scheme predominantly investing in mid cap stocks.",
+      "source_url": "https://www.hdfcfund.com/explore/mutual-funds/hdfc-mid-cap-fund/direct",
+      "source_title": "HDFC Mid Cap Fund – Direct Plan (hdfcfund.com)",
+      "last_updated": "2026-12-19"
+    },
+    {
+      "id": "hdfc-mid-cap:inception",
+      "kind": "fact",
+      "scheme_id": "hdfc-mid-cap",
+      "attribute": "inception",
+      "text": "HDFC Mid Cap Fund (Direct Plan) shows an inception date of 01 January 2013 on its official scheme page.",
+      "source_url": "https://www.hdfcfund.com/explore/mutual-funds/hdfc-mid-cap-fund/direct",
+      "source_title": "HDFC Mid Cap Fund – Direct Plan (hdfcfund.com)",
+      "last_updated": "2026-12-19"
+    },
+    {
+      "id": "hdfc-mid-cap:expense_ratio",
+      "kind": "fact",
+      "scheme_id": "hdfc-mid-cap",
+      "attribute": "expense_ratio",
+      "text": "The official HDFC MF page lists the Direct Plan Total Expense Ratio (TER) of HDFC Mid Cap Fund as 0.73%. TER can change; the plan-wise figure is updated in HDFC MF's TER report.",
+      "source_url": "https://www.hdfcfund.com/explore/mutual-funds/hdfc-mid-cap-fund/direct",
+      "source_title": "HDFC Mid Cap Fund – Direct Plan (hdfcfund.com)",
+      "last_updated": "2026-12-19"
+    },
+    {
+      "id": "hdfc-mid-cap:exit_load",
+      "kind": "fact",
+      "scheme_id": "hdfc-mid-cap",
+      "attribute": "exit_load",
+      "text": "HDFC Mid Cap Fund charges an exit load of 1.00% if units are redeemed or switched out within 1 year from the date of allotment. No exit load is payable after 1 year.",
+      "source_url": "https://www.hdfcfund.com/explore/mutual-funds/hdfc-mid-cap-fund/direct",
+      "source_title": "HDFC Mid Cap Fund – Direct Plan (hdfcfund.com)",
+      "last_updated": "2026-12-19"
+    },
+    {
+      "id": "hdfc-mid-cap:min_sip",
+      "kind": "fact",
+      "scheme_id": "hdfc-mid-cap",
+      "attribute": "min_sip",
+      "text": "The minimum SIP amount for HDFC Mid Cap Fund is ₹100.",
+      "source_url": "https://www.hdfcfund.com/explore/mutual-funds/hdfc-mid-cap-fund/direct",
+      "source_title": "HDFC Mid Cap Fund – Direct Plan (hdfcfund.com)",
+      "last_updated": "2026-12-19"
+    },
+    {
+      "id": "hdfc-mid-cap:min_lumpsum",
+      "kind": "fact",
+      "scheme_id": "hdfc-mid-cap",
+      "attribute": "min_lumpsum",
+      "text": "The minimum lumpsum investment for HDFC Mid Cap Fund is ₹100, and additional purchases also have a minimum of ₹100.",
+      "source_url": "https://www.hdfcfund.com/explore/mutual-funds/hdfc-mid-cap-fund/direct",
+      "source_title": "HDFC Mid Cap Fund – Direct Plan (hdfcfund.com)",
+      "last_updated": "2026-12-19"
+    },
+    {
+      "id": "hdfc-mid-cap:benchmark",
+      "kind": "fact",
+      "scheme_id": "hdfc-mid-cap",
+      "attribute": "benchmark",
+      "text": "The benchmark of HDFC Mid Cap Fund is the NIFTY Midcap 150 Index (Total Returns Index).",
+      "source_url": "https://www.hdfcfund.com/explore/mutual-funds/hdfc-mid-cap-fund/direct",
+      "source_title": "HDFC Mid Cap Fund – Direct Plan (hdfcfund.com)",
+      "last_updated": "2026-12-19"
+    },
+    {
+      "id": "hdfc-mid-cap:riskometer",
+      "kind": "fact",
+      "scheme_id": "hdfc-mid-cap",
+      "attribute": "riskometer",
+      "text": "HDFC Mid Cap Fund is classified as Very High on the riskometer.",
+      "source_url": "https://www.hdfcfund.com/explore/mutual-funds/hdfc-mid-cap-fund/direct",
+      "source_title": "HDFC Mid Cap Fund – Direct Plan (hdfcfund.com)",
+      "last_updated": "2026-12-19"
+    },
+    {
+      "id": "hdfc-mid-cap:fund_manager",
+      "kind": "fact",
+      "scheme_id": "hdfc-mid-cap",
+      "attribute": "fund_manager",
+      "text": "HDFC Mid Cap Fund is managed by Mr. Chirag Setalvad and Mr. Dhruv Muchhal (overseas investments).",
+      "source_url": "https://www.hdfcfund.com/explore/mutual-funds/hdfc-mid-cap-fund/direct",
+      "source_title": "HDFC Mid Cap Fund – Direct Plan (hdfcfund.com)",
+      "last_updated": "2026-12-19"
+    },
+    {
+      "id": "hdfc-mid-cap:aum",
+      "kind": "fact",
+      "scheme_id": "hdfc-mid-cap",
+      "attribute": "aum",
+      "text": "The official HDFC MF page shows AUM of ₹1,09,847.79 crore for HDFC Mid Cap Fund as on 30 November 2026.",
+      "source_url": "https://www.hdfcfund.com/explore/mutual-funds/hdfc-mid-cap-fund/direct",
+      "source_title": "HDFC Mid Cap Fund – Direct Plan (hdfcfund.com)",
+      "last_updated": "2026-12-19"
+    },
+    {
+      "id": "hdfc-mid-cap:lock_in",
+      "kind": "fact",
+      "scheme_id": "hdfc-mid-cap",
+      "attribute": "lock_in",
+      "text": "HDFC Mid Cap Fund has no lock-in period (listed as NA on the official page).",
+      "source_url": "https://www.hdfcfund.com/explore/mutual-funds/hdfc-mid-cap-fund/direct",
+      "source_title": "HDFC Mid Cap Fund – Direct Plan (hdfcfund.com)",
+      "last_updated": "2026-12-19"
+    },
+    {
+      "id": "hdfc-mid-cap:plans",
+      "kind": "fact",
+      "scheme_id": "hdfc-mid-cap",
+      "attribute": "plans",
+      "text": "HDFC Mid Cap Fund is offered in Direct and Regular plans, each with Growth and IDCW options.",
+      "source_url": "https://www.hdfcfund.com/explore/mutual-funds/hdfc-mid-cap-fund/direct",
+      "source_title": "HDFC Mid Cap Fund – Direct Plan (hdfcfund.com)",
+      "last_updated": "2026-12-19"
+    },
+    {
+      "id": "hdfc-small-cap:category",
+      "kind": "fact",
+      "scheme_id": "hdfc-small-cap",
+      "attribute": "category",
+      "text": "HDFC Small Cap Fund is an open-ended equity scheme predominantly investing in small cap stocks.",
+      "source_url": "https://www.hdfcfund.com/explore/mutual-funds/hdfc-small-cap-fund/direct",
+      "source_title": "HDFC Small Cap Fund – Direct Plan (hdfcfund.com)",
+      "last_updated": "2026-10-26"
+    },
+    {
+      "id": "hdfc-small-cap:inception",
+      "kind": "fact",
+      "scheme_id": "hdfc-small-cap",
+      "attribute": "inception",
+      "text": "HDFC Small Cap Fund (Direct Plan) shows an inception date of 01 January 2013 on its official scheme page.",
+      "source_url": "https://www.hdfcfund.com/explore/mutual-funds/hdfc-small-cap-fund/direct",
+      "source_title": "HDFC Small Cap Fund – Direct Plan (hdfcfund.com)",
+      "last_updated": "2026-10-26"
+    },
+    {
+      "id": "hdfc-small-cap:expense_ratio",
+      "kind": "fact",
+      "scheme_id": "hdfc-small-cap",
+      "attribute": "expense_ratio",
+      "text": "The official HDFC MF Direct Plan page of HDFC Small Cap Fund lists a Total Expense Ratio (TER) of 0.80%. The page does not show an as-on date, so check HDFC MF's TER report for the current plan-wise figure.",
+      "source_url": "https://www.hdfcfund.com/explore/mutual-funds/hdfc-small-cap-fund/direct",
+      "source_title": "HDFC Small Cap Fund – Direct Plan (hdfcfund.com)",
+      "last_updated": "2026-10-26"
+    },
+    {
+      "id": "hdfc-small-cap:exit_load",
+      "kind": "fact",
+      "scheme_id": "hdfc-small-cap",
+      "attribute": "exit_load",
+      "text": "HDFC Small Cap Fund charges an exit load of 1.00% if units are redeemed or switched out within 1 year from the date of allotment. No exit load is payable after 1 year.",
+      "source_url": "https://www.hdfcfund.com/explore/mutual-funds/hdfc-small-cap-fund/direct",
+      "source_title": "HDFC Small Cap Fund – Direct Plan (hdfcfund.com)",
+      "last_updated": "2026-10-26"
+    },
+    {
+      "id": "hdfc-small-cap:min_sip",
+      "kind": "fact",
+      "scheme_id": "hdfc-small-cap",
+      "attribute": "min_sip",
+      "text": "The minimum SIP amount for HDFC Small Cap Fund is ₹100.",
+      "source_url": "https://www.hdfcfund.com/explore/mutual-funds/hdfc-small-cap-fund/direct",
+      "source_title": "HDFC Small Cap Fund – Direct Plan (hdfcfund.com)",
+      "last_updated": "2026-10-26"
+    },
+    {
+      "id": "hdfc-small-cap:min_lumpsum",
+      "kind": "fact",
+      "scheme_id": "hdfc-small-cap",
+      "attribute": "min_lumpsum",
+      "text": "The minimum investment for HDFC Small Cap Fund is ₹100 and any amount thereafter, as stated on the official scheme page.",
+      "source_url": "https://www.hdfcfund.com/explore/mutual-funds/hdfc-small-cap-fund/direct",
+      "source_title": "HDFC Small Cap Fund – Direct Plan (hdfcfund.com)",
+      "last_updated": "2026-10-26"
+    },
+    {
+      "id": "hdfc-small-cap:benchmark",
+      "kind": "fact",
+      "scheme_id": "hdfc-small-cap",
+      "attribute": "benchmark",
+      "text": "The benchmark of HDFC Small Cap Fund is the BSE 250 SmallCap Index (Total Returns Index).",
+      "source_url": "https://www.hdfcfund.com/explore/mutual-funds/hdfc-small-cap-fund/direct",
+      "source_title": "HDFC Small Cap Fund – Direct Plan (hdfcfund.com)",
+      "last_updated": "2026-10-26"
+    },
+    {
+      "id": "hdfc-small-cap:riskometer",
+      "kind": "fact",
+      "scheme_id": "hdfc-small-cap",
+      "attribute": "riskometer",
+      "text": "HDFC Small Cap Fund is classified as Very High on the riskometer.",
+      "source_url": "https://www.hdfcfund.com/explore/mutual-funds/hdfc-small-cap-fund/direct",
+      "source_title": "HDFC Small Cap Fund – Direct Plan (hdfcfund.com)",
+      "last_updated": "2026-10-26"
+    },
+    {
+      "id": "hdfc-small-cap:fund_manager",
+      "kind": "fact",
+      "scheme_id": "hdfc-small-cap",
+      "attribute": "fund_manager",
+      "text": "HDFC Small Cap Fund is managed by Mr. Chirag Setalvad and Mr. Dhruv Muchhal (overseas investments).",
+      "source_url": "https://www.hdfcfund.com/explore/mutual-funds/hdfc-small-cap-fund/direct",
+      "source_title": "HDFC Small Cap Fund – Direct Plan (hdfcfund.com)",
+      "last_updated": "2026-10-26"
+    },
+    {
+      "id": "hdfc-small-cap:aum",
+      "kind": "fact",
+      "scheme_id": "hdfc-small-cap",
+      "attribute": "aum",
+      "text": "The official HDFC MF page shows AUM of ₹40,800.81 crore for HDFC Small Cap Fund as on 30 September 2026.",
+      "source_url": "https://www.hdfcfund.com/explore/mutual-funds/hdfc-small-cap-fund/direct",
+      "source_title": "HDFC Small Cap Fund – Direct Plan (hdfcfund.com)",
+      "last_updated": "2026-10-26"
+    },
+    {
+      "id": "hdfc-small-cap:lock_in",
+      "kind": "fact",
+      "scheme_id": "hdfc-small-cap",
+      "attribute": "lock_in",
+      "text": "HDFC Small Cap Fund has no lock-in period (listed as NA on the official page).",
+      "source_url": "https://www.hdfcfund.com/explore/mutual-funds/hdfc-small-cap-fund/direct",
+      "source_title": "HDFC Small Cap Fund – Direct Plan (hdfcfund.com)",
+      "last_updated": "2026-10-26"
+    },
+    {
+      "id": "hdfc-small-cap:plans",
+      "kind": "fact",
+      "scheme_id": "hdfc-small-cap",
+      "attribute": "plans",
+      "text": "HDFC Small Cap Fund is offered in Direct and Regular plans, with Growth and IDCW options.",
+      "source_url": "https://www.hdfcfund.com/explore/mutual-funds/hdfc-small-cap-fund/direct",
+      "source_title": "HDFC Small Cap Fund – Direct Plan (hdfcfund.com)",
+      "last_updated": "2026-10-26"
+    },
+    {
+      "id": "hdfc-large-cap:category",
+      "kind": "fact",
+      "scheme_id": "hdfc-large-cap",
+      "attribute": "category",
+      "text": "HDFC Large Cap Fund is an open-ended equity scheme predominantly investing in large cap stocks, with at least 80% in large caps as defined by SEBI.",
+      "source_url": "https://www.hdfcfund.com/explore/mutual-funds/hdfc-large-cap-fund/direct",
+      "source_title": "HDFC Large Cap Fund – Direct Plan (hdfcfund.com)",
+      "last_updated": "2026-12-19"
+    },
+    {
+      "id": "hdfc-large-cap:inception",
+      "kind": "fact",
+      "scheme_id": "hdfc-large-cap",
+      "attribute": "inception",
+      "text": "HDFC Large Cap Fund (Direct Plan) shows an inception date of 01 January 2013 on its official scheme page.",
+      "source_url": "https://www.hdfcfund.com/explore/mutual-funds/hdfc-large-cap-fund/direct",
+      "source_title": "HDFC Large Cap Fund – Direct Plan (hdfcfund.com)",
+      "last_updated": "2026-12-19"
+    },
+    {
+      "id": "hdfc-large-cap:expense_ratio",
+      "kind": "fact",
+      "scheme_id": "hdfc-large-cap",
+      "attribute": "expense_ratio",
+      "text": "The official HDFC MF Direct Plan page of HDFC Large Cap Fund lists a Total Expense Ratio (TER) of 1.00%. The page does not show an as-on date, so check HDFC MF's TER report for the current plan-wise figure.",
+      "source_url": "https://www.hdfcfund.com/explore/mutual-funds/hdfc-large-cap-fund/direct",
+      "source_title": "HDFC Large Cap Fund – Direct Plan (hdfcfund.com)",
+      "last_updated": "2026-12-19"
+    },
+    {
+      "id": "hdfc-large-cap:exit_load",
+      "kind": "fact",
+      "scheme_id": "hdfc-large-cap",
+      "attribute": "exit_load",
+      "text": "HDFC Large Cap Fund charges an exit load of 1.00% if units are redeemed or switched out within 1 year from the date of allotment. No exit load applies after 1 year, or on bonus units and IDCW reinvestment units.",
+      "source_url": "https://www.hdfcfund.com/explore/mutual-funds/hdfc-large-cap-fund/direct",
+      "source_title": "HDFC Large Cap Fund – Direct Plan (hdfcfund.com)",
+      "last_updated": "2026-12-19"
+    },
+    {
+      "id": "hdfc-large-cap:min_sip",
+      "kind": "fact",
+      "scheme_id": "hdfc-large-cap",
+      "attribute": "min_sip",
+      "text": "The minimum SIP amount for HDFC Large Cap Fund is ₹100.",
+      "source_url": "https://www.hdfcfund.com/explore/mutual-funds/hdfc-large-cap-fund/direct",
+      "source_title": "HDFC Large Cap Fund – Direct Plan (hdfcfund.com)",
+      "last_updated": "2026-12-19"
+    },
+    {
+      "id": "hdfc-large-cap:benchmark",
+      "kind": "fact",
+      "scheme_id": "hdfc-large-cap",
+      "attribute": "benchmark",
+      "text": "The benchmark of HDFC Large Cap Fund is the NIFTY 100 Index (Total Returns Index).",
+      "source_url": "https://www.hdfcfund.com/explore/mutual-funds/hdfc-large-cap-fund/direct",
+      "source_title": "HDFC Large Cap Fund – Direct Plan (hdfcfund.com)",
+      "last_updated": "2026-12-19"
+    },
+    {
+      "id": "hdfc-large-cap:riskometer",
+      "kind": "fact",
+      "scheme_id": "hdfc-large-cap",
+      "attribute": "riskometer",
+      "text": "HDFC Large Cap Fund is classified as Very High on the riskometer.",
+      "source_url": "https://www.hdfcfund.com/explore/mutual-funds/hdfc-large-cap-fund/direct",
+      "source_title": "HDFC Large Cap Fund – Direct Plan (hdfcfund.com)",
+      "last_updated": "2026-12-19"
+    },
+    {
+      "id": "hdfc-large-cap:fund_manager",
+      "kind": "fact",
+      "scheme_id": "hdfc-large-cap",
+      "attribute": "fund_manager",
+      "text": "HDFC Large Cap Fund is managed by Mr. Rahul Baijal and Mr. Dhruv Muchhal (overseas investments).",
+      "source_url": "https://www.hdfcfund.com/explore/mutual-funds/hdfc-large-cap-fund/direct",
+      "source_title": "HDFC Large Cap Fund – Direct Plan (hdfcfund.com)",
+      "last_updated": "2026-12-19"
+    },
+    {
+      "id": "hdfc-large-cap:aum",
+      "kind": "fact",
+      "scheme_id": "hdfc-large-cap",
+      "attribute": "aum",
+      "text": "The official HDFC MF page shows AUM of ₹41,863.23 crore for HDFC Large Cap Fund as on 30 November 2026.",
+      "source_url": "https://www.hdfcfund.com/explore/mutual-funds/hdfc-large-cap-fund/direct",
+      "source_title": "HDFC Large Cap Fund – Direct Plan (hdfcfund.com)",
+      "last_updated": "2026-12-19"
+    },
+    {
+      "id": "hdfc-large-cap:lock_in",
+      "kind": "fact",
+      "scheme_id": "hdfc-large-cap",
+      "attribute": "lock_in",
+      "text": "HDFC Large Cap Fund has no lock-in period (listed as NA on the official page).",
+      "source_url": "https://www.hdfcfund.com/explore/mutual-funds/hdfc-large-cap-fund/direct",
+      "source_title": "HDFC Large Cap Fund – Direct Plan (hdfcfund.com)",
+      "last_updated": "2026-12-19"
+    },
+    {
+      "id": "hdfc-large-cap:plans",
+      "kind": "fact",
+      "scheme_id": "hdfc-large-cap",
+      "attribute": "plans",
+      "text": "HDFC Large Cap Fund is offered in Direct and Regular plans.",
+      "source_url": "https://www.hdfcfund.com/explore/mutual-funds/hdfc-large-cap-fund/direct",
+      "source_title": "HDFC Large Cap Fund – Direct Plan (hdfcfund.com)",
+      "last_updated": "2026-12-19"
+    },
+    {
+      "id": "hdfc-elss:category",
+      "kind": "fact",
+      "scheme_id": "hdfc-elss",
+      "attribute": "category",
+      "text": "HDFC ELSS Tax Saver Fund is an open-ended Equity Linked Savings Scheme with a statutory lock-in of 3 years and tax benefit.",
+      "source_url": "https://www.hdfcfund.com/explore/mutual-funds/hdfc-elss-tax-saver/direct",
+      "source_title": "HDFC ELSS Tax Saver Fund – Direct Plan (hdfcfund.com)",
+      "last_updated": "2026-12-19"
+    },
+    {
+      "id": "hdfc-elss:inception",
+      "kind": "fact",
+      "scheme_id": "hdfc-elss",
+      "attribute": "inception",
+      "text": "HDFC ELSS Tax Saver Fund (Direct Plan) shows an inception date of 01 January 2013 on its official scheme page.",
+      "source_url": "https://www.hdfcfund.com/explore/mutual-funds/hdfc-elss-tax-saver/direct",
+      "source_title": "HDFC ELSS Tax Saver Fund – Direct Plan (hdfcfund.com)",
+      "last_updated": "2026-12-19"
+    },
+    {
+      "id": "hdfc-elss:expense_ratio",
+      "kind": "fact",
+      "scheme_id": "hdfc-elss",
+      "attribute": "expense_ratio",
+      "text": "The official HDFC MF Direct Plan page of HDFC ELSS Tax Saver Fund lists a Total Expense Ratio (TER) of 1.18%, including additional expenses and GST on management fees. The page does not show an as-on date, so check HDFC MF's TER report for the current plan-wise figure.",
+      "source_url": "https://www.hdfcfund.com/explore/mutual-funds/hdfc-elss-tax-saver/direct",
+      "source_title": "HDFC ELSS Tax Saver Fund – Direct Plan (hdfcfund.com)",
+      "last_updated": "2026-12-19"
+    },
+    {
+      "id": "hdfc-elss:exit_load",
+      "kind": "fact",
+      "scheme_id": "hdfc-elss",
+      "attribute": "exit_load",
+      "text": "HDFC ELSS Tax Saver Fund has no exit load (NIL). Units are subject to the statutory 3-year lock-in from the date of allotment.",
+      "source_url": "https://www.hdfcfund.com/explore/mutual-funds/hdfc-elss-tax-saver/direct",
+      "source_title": "HDFC ELSS Tax Saver Fund – Direct Plan (hdfcfund.com)",
+      "last_updated": "2026-12-19"
+    },
+    {
+      "id": "hdfc-elss:min_sip",
+      "kind": "fact",
+      "scheme_id": "hdfc-elss",
+      "attribute": "min_sip",
+      "text": "The minimum SIP amount for HDFC ELSS Tax Saver Fund is ₹500.",
+      "source_url": "https://www.hdfcfund.com/explore/mutual-funds/hdfc-elss-tax-saver/direct",
+      "source_title": "HDFC ELSS Tax Saver Fund – Direct Plan (hdfcfund.com)",
+      "last_updated": "2026-12-19"
+    },
+    {
+      "id": "hdfc-elss:min_lumpsum",
+      "kind": "fact",
+      "scheme_id": "hdfc-elss",
+      "attribute": "min_lumpsum",
+      "text": "The minimum application amount for HDFC ELSS Tax Saver Fund is ₹500, and any additional purchase must also be at least ₹500.",
+      "source_url": "https://www.hdfcfund.com/explore/mutual-funds/hdfc-elss-tax-saver/direct",
+      "source_title": "HDFC ELSS Tax Saver Fund – Direct Plan (hdfcfund.com)",
+      "last_updated": "2026-12-19"
+    },
+    {
+      "id": "hdfc-elss:benchmark",
+      "kind": "fact",
+      "scheme_id": "hdfc-elss",
+      "attribute": "benchmark",
+      "text": "The benchmark of HDFC ELSS Tax Saver Fund is the NIFTY 500 Total Returns Index.",
+      "source_url": "https://www.hdfcfund.com/explore/mutual-funds/hdfc-elss-tax-saver/direct",
+      "source_title": "HDFC ELSS Tax Saver Fund – Direct Plan (hdfcfund.com)",
+      "last_updated": "2026-12-19"
+    },
+    {
+      "id": "hdfc-elss:riskometer",
+      "kind": "fact",
+      "scheme_id": "hdfc-elss",
+      "attribute": "riskometer",
+      "text": "HDFC ELSS Tax Saver Fund is classified as Very High on the riskometer.",
+      "source_url": "https://www.hdfcfund.com/explore/mutual-funds/hdfc-elss-tax-saver/direct",
+      "source_title": "HDFC ELSS Tax Saver Fund – Direct Plan (hdfcfund.com)",
+      "last_updated": "2026-12-19"
+    },
+    {
+      "id": "hdfc-elss:fund_manager",
+      "kind": "fact",
+      "scheme_id": "hdfc-elss",
+      "attribute": "fund_manager",
+      "text": "HDFC ELSS Tax Saver Fund is managed by Mr. Amar Kalkundrikar and Mr. Dhruv Muchhal (overseas investments).",
+      "source_url": "https://www.hdfcfund.com/explore/mutual-funds/hdfc-elss-tax-saver/direct",
+      "source_title": "HDFC ELSS Tax Saver Fund – Direct Plan (hdfcfund.com)",
+      "last_updated": "2026-12-19"
+    },
+    {
+      "id": "hdfc-elss:aum",
+      "kind": "fact",
+      "scheme_id": "hdfc-elss",
+      "attribute": "aum",
+      "text": "The official HDFC MF page shows AUM of ₹16,845.53 crore for HDFC ELSS Tax Saver Fund as on 30 November 2026.",
+      "source_url": "https://www.hdfcfund.com/explore/mutual-funds/hdfc-elss-tax-saver/direct",
+      "source_title": "HDFC ELSS Tax Saver Fund – Direct Plan (hdfcfund.com)",
+      "last_updated": "2026-12-19"
+    },
+    {
+      "id": "hdfc-elss:lock_in",
+      "kind": "fact",
+      "scheme_id": "hdfc-elss",
+      "attribute": "lock_in",
+      "text": "HDFC ELSS Tax Saver Fund has a statutory lock-in period of 3 years.",
+      "source_url": "https://www.hdfcfund.com/explore/mutual-funds/hdfc-elss-tax-saver/direct",
+      "source_title": "HDFC ELSS Tax Saver Fund – Direct Plan (hdfcfund.com)",
+      "last_updated": "2026-12-19"
+    },
+    {
+      "id": "hdfc-elss:plans",
+      "kind": "fact",
+      "scheme_id": "hdfc-elss",
+      "attribute": "plans",
+      "text": "HDFC ELSS Tax Saver Fund is offered in Direct and Regular plans, each with Growth and IDCW options.",
+      "source_url": "https://www.hdfcfund.com/explore/mutual-funds/hdfc-elss-tax-saver/direct",
+      "source_title": "HDFC ELSS Tax Saver Fund – Direct Plan (hdfcfund.com)",
+      "last_updated": "2026-12-19"
+    },
+    {
+      "id": "hdfc-gold-fof:category",
+      "kind": "fact",
+      "scheme_id": "hdfc-gold-fof",
+      "attribute": "category",
+      "text": "HDFC Gold ETF Fund of Fund is an open-ended Fund of Fund scheme that seeks capital appreciation by investing in units of HDFC Gold Exchange Traded Fund.",
+      "source_url": "https://www.hdfcfund.com/explore/mutual-funds/hdfc-gold-etf-fund-fund/direct",
+      "source_title": "HDFC Gold ETF Fund of Fund – Direct Plan (hdfcfund.com)",
+      "last_updated": "2026-12-19"
+    },
+    {
+      "id": "hdfc-gold-fof:inception",
+      "kind": "fact",
+      "scheme_id": "hdfc-gold-fof",
+      "attribute": "inception",
+      "text": "HDFC Gold ETF Fund of Fund (Direct Plan) shows an inception date of 01 January 2013 on its official scheme page.",
+      "source_url": "https://www.hdfcfund.com/explore/mutual-funds/hdfc-gold-etf-fund-fund/direct",
+      "source_title": "HDFC Gold ETF Fund of Fund – Direct Plan (hdfcfund.com)",
+      "last_updated": "2026-12-19"
+    },
+    {
+      "id": "hdfc-gold-fof:expense_ratio",
+      "kind": "fact",
+      "scheme_id": "hdfc-gold-fof",
+      "attribute": "expense_ratio",
+      "text": "The official HDFC MF Direct Plan page of HDFC Gold ETF Fund of Fund lists a Total Expense Ratio (TER) of 0.20%, including additional expenses and GST on management fees. The page does not show an as-on date, so check HDFC MF's TER report for the current plan-wise figure.",
+      "source_url": "https://www.hdfcfund.com/explore/mutual-funds/hdfc-gold-etf-fund-fund/direct",
+      "source_title": "HDFC Gold ETF Fund of Fund – Direct Plan (hdfcfund.com)",
+      "last_updated": "2026-12-19"
+    },
+    {
+      "id": "hdfc-gold-fof:exit_load",
+      "kind": "fact",
+      "scheme_id": "hdfc-gold-fof",
+      "attribute": "exit_load",
+      "text": "HDFC Gold ETF Fund of Fund charges an exit load of 1% if units are redeemed or switched out within 15 days from the date of allotment. No exit load is payable on or after 15 days.",
+      "source_url": "https://www.hdfcfund.com/explore/mutual-funds/hdfc-gold-etf-fund-fund/direct",
+      "source_title": "HDFC Gold ETF Fund of Fund – Direct Plan (hdfcfund.com)",
+      "last_updated": "2026-12-19"
+    },
+    {
+      "id": "hdfc-gold-fof:min_sip",
+      "kind": "fact",
+      "scheme_id": "hdfc-gold-fof",
+      "attribute": "min_sip",
+      "text": "The minimum SIP amount for HDFC Gold ETF Fund of Fund is ₹100.",
+      "source_url": "https://www.hdfcfund.com/explore/mutual-funds/hdfc-gold-etf-fund-fund/direct",
+      "source_title": "HDFC Gold ETF Fund of Fund – Direct Plan (hdfcfund.com)",
+      "last_updated": "2026-12-19"
+    },
+    {
+      "id": "hdfc-gold-fof:benchmark",
+      "kind": "fact",
+      "scheme_id": "hdfc-gold-fof",
+      "attribute": "benchmark",
+      "text": "The benchmark of HDFC Gold ETF Fund of Fund is the Domestic Price of Physical Gold.",
+      "source_url": "https://www.hdfcfund.com/explore/mutual-funds/hdfc-gold-etf-fund-fund/direct",
+      "source_title": "HDFC Gold ETF Fund of Fund – Direct Plan (hdfcfund.com)",
+      "last_updated": "2026-12-19"
+    },
+    {
+      "id": "hdfc-gold-fof:riskometer",
+      "kind": "fact",
+      "scheme_id": "hdfc-gold-fof",
+      "attribute": "riskometer",
+      "text": "HDFC Gold ETF Fund of Fund is classified as High on the riskometer.",
+      "source_url": "https://www.hdfcfund.com/explore/mutual-funds/hdfc-gold-etf-fund-fund/direct",
+      "source_title": "HDFC Gold ETF Fund of Fund – Direct Plan (hdfcfund.com)",
+      "last_updated": "2026-12-19"
+    },
+    {
+      "id": "hdfc-gold-fof:fund_manager",
+      "kind": "fact",
+      "scheme_id": "hdfc-gold-fof",
+      "attribute": "fund_manager",
+      "text": "HDFC Gold ETF Fund of Fund is managed by Ms. Nandita Menezes and Mr. Arun Agarwal.",
+      "source_url": "https://www.hdfcfund.com/explore/mutual-funds/hdfc-gold-etf-fund-fund/direct",
+      "source_title": "HDFC Gold ETF Fund of Fund – Direct Plan (hdfcfund.com)",
+      "last_updated": "2026-12-19"
+    },
+    {
+      "id": "hdfc-gold-fof:aum",
+      "kind": "fact",
+      "scheme_id": "hdfc-gold-fof",
+      "attribute": "aum",
+      "text": "The official HDFC MF page shows AUM of ₹10,098.54 crore for HDFC Gold ETF Fund of Fund as on 30 November 2026.",
+      "source_url": "https://www.hdfcfund.com/explore/mutual-funds/hdfc-gold-etf-fund-fund/direct",
+      "source_title": "HDFC Gold ETF Fund of Fund – Direct Plan (hdfcfund.com)",
+      "last_updated": "2026-12-19"
+    },
+    {
+      "id": "hdfc-gold-fof:lock_in",
+      "kind": "fact",
+      "scheme_id": "hdfc-gold-fof",
+      "attribute": "lock_in",
+      "text": "HDFC Gold ETF Fund of Fund has no lock-in period (listed as NA on the official page).",
+      "source_url": "https://www.hdfcfund.com/explore/mutual-funds/hdfc-gold-etf-fund-fund/direct",
+      "source_title": "HDFC Gold ETF Fund of Fund – Direct Plan (hdfcfund.com)",
+      "last_updated": "2026-12-19"
+    },
+    {
+      "id": "hdfc-gold-fof:plans",
+      "kind": "fact",
+      "scheme_id": "hdfc-gold-fof",
+      "attribute": "plans",
+      "text": "HDFC Gold ETF Fund of Fund is offered in Direct and Regular plans.",
+      "source_url": "https://www.hdfcfund.com/explore/mutual-funds/hdfc-gold-etf-fund-fund/direct",
+      "source_title": "HDFC Gold ETF Fund of Fund – Direct Plan (hdfcfund.com)",
+      "last_updated": "2026-12-19"
+    },
+    {
+      "id": "hdfc-large-cap:documents",
+      "kind": "fact",
+      "scheme_id": "hdfc-large-cap",
+      "attribute": "documents",
+      "text": "The Key Information Memorandum (KIM) of HDFC Large Cap Fund summarises its scheme terms, including loads, minimum amounts and riskometer. The full Scheme Information Document (SID) is also available on the official scheme page.",
+      "source_url": "https://files.hdfcfund.com/s3fs-public/KIM/2026-11/KIM_HDFC%20Large%20Cap%20Fund%20dated%20November%2025%2C%202026.pdf?VersionId=YAhAMZf.whs5g9ZG4tSN0BKD30VBT35L",
+      "source_title": "KIM – HDFC Large Cap Fund (hdfcfund.com)",
+      "last_updated": "2026-12-19"
+    },
+    {
+      "id": "hdfc-mid-cap:documents",
+      "kind": "fact",
+      "scheme_id": "hdfc-mid-cap",
+      "attribute": "documents",
+      "text": "The Key Information Memorandum (KIM) of HDFC Mid Cap Fund summarises its scheme terms, including loads, minimum amounts and riskometer. The full Scheme Information Document (SID) is also available on the official scheme page.",
+      "source_url": "https://files.hdfcfund.com/s3fs-public/KIM/2026-11/KIM_HDFC%20Mid%20Cap%20Fund%20dated%20November%2025%2C%202026.pdf?VersionId=bO0q0TWuFM0bDuH0MGff4n9nB.omdmX6",
+      "source_title": "KIM – HDFC Mid Cap Fund (hdfcfund.com)",
+      "last_updated": "2026-12-19"
+    },
+    {
+      "id": "hdfc-small-cap:documents",
+      "kind": "fact",
+      "scheme_id": "hdfc-small-cap",
+      "attribute": "documents",
+      "text": "The Key Information Memorandum (KIM) of HDFC Small Cap Fund summarises its scheme terms, including loads, minimum amounts and riskometer. The full Scheme Information Document (SID) is also available on the official scheme page.",
+      "source_url": "https://files.hdfcfund.com/s3fs-public/KIM/2025-11/KIM%20-%20HDFC%20Small%20Cap%20Fund%20dated%20November%2021%2C%202025_0.pdf?VersionId=pPEndNLX7BQsCy41dKIvauo_DlRvI59A",
+      "source_title": "KIM – HDFC Small Cap Fund (hdfcfund.com)",
+      "last_updated": "2026-10-26"
+    },
+    {
+      "id": "hdfc-elss:documents",
+      "kind": "fact",
+      "scheme_id": "hdfc-elss",
+      "attribute": "documents",
+      "text": "The Key Information Memorandum (KIM) of HDFC ELSS Tax Saver Fund summarises its scheme terms, including loads, minimum amounts and riskometer. The full Scheme Information Document (SID) is also available on the official scheme page.",
+      "source_url": "https://files.hdfcfund.com/s3fs-public/KIM/2026-11/KIM_HDFC%20ELSS%20-%20Tax%20Saver%20Fund%20dated%20November%2025%2C%202026.pdf?VersionId=jusR0.yTxErEAffHZFY1oWzaCjI.yq8x",
+      "source_title": "KIM – HDFC ELSS Tax Saver Fund (hdfcfund.com)",
+      "last_updated": "2026-12-19"
+    },
+    {
+      "id": "hdfc-gold-fof:documents",
+      "kind": "fact",
+      "scheme_id": "hdfc-gold-fof",
+      "attribute": "documents",
+      "text": "The Key Information Memorandum (KIM) of HDFC Gold ETF Fund of Fund summarises its scheme terms, including loads, minimum amounts and riskometer. The full Scheme Information Document (SID) is also available on the official scheme page.",
+      "source_url": "https://files.hdfcfund.com/s3fs-public/KIM/2026-11/KIM_HDFC%20Gold%20ETF%20Fund%20of%20Fund%20dated%20November%2025%2C%202026.pdf?VersionId=7UW93l5ajdvaXaBrh3FCOcjhN99r.PYX",
+      "source_title": "KIM – HDFC Gold ETF Fund of Fund (hdfcfund.com)",
+      "last_updated": "2026-12-19"
+    },
+    {
+      "id": "general:statement",
+      "kind": "fact",
+      "scheme_id": "general",
+      "attribute": "statement",
+      "text": "You can request an HDFC Mutual Fund account statement through the hdfcfund.com statement page using your folio number, through the IVR on 1800-3010-6767, by SMS, or at any HDFC MF Investor Service Centre. Emailed statements go to the email ID registered with HDFC MF, and statements on specific request are provided within 5 business days.",
+      "source_url": "https://www.hdfcfund.com/information/request-statement",
+      "source_title": "Request Statement – HDFC Mutual Fund",
+      "last_updated": "2026-12-19"
+    },
+    {
+      "id": "general:cas",
+      "kind": "fact",
+      "scheme_id": "general",
+      "attribute": "cas",
+      "text": "A Consolidated Account Statement (CAS) is sent by mail or email on or before the 10th of the following month to unitholders whose folios had transactions in that month. It can also be requested through the CAMS link on HDFC MF's request-statement page.",
+      "source_url": "https://www.hdfcfund.com/information/request-statement",
+      "source_title": "Request Statement – HDFC Mutual Fund",
+      "last_updated": "2026-12-19"
+    },
+    {
+      "id": "general:capital_gains",
+      "kind": "fact",
+      "scheme_id": "general",
+      "attribute": "capital_gains",
+      "text": "HDFC Mutual Fund's request-statement page links to a Capital Gains Statement through the HDFC MF investor portal. A separate consolidated realized gains statement is available through the CAMS link on the same page.",
+      "source_url": "https://www.hdfcfund.com/information/request-statement",
+      "source_title": "Request Statement – HDFC Mutual Fund",
+      "last_updated": "2026-12-19"
+    },
+    {
+      "id": "general:riskometer_scale",
+      "kind": "fact",
+      "scheme_id": "general",
+      "attribute": "riskometer_scale",
+      "text": "The SEBI-mandated riskometer rates a mutual fund scheme on six levels: Low, Low to Moderate, Moderate, Moderately High, High and Very High.",
+      "source_url": "https://www.amfiindia.com/online-center/risk-o-meter",
+      "source_title": "Risk-o-Meter – AMFI",
+      "last_updated": "2026-12-19"
+    },
+    {
+      "id": "general:elss_lockin",
+      "kind": "fact",
+      "scheme_id": "general",
+      "attribute": "elss_lockin",
+      "text": "ELSS (Equity Linked Savings Scheme) funds carry a statutory lock-in of 3 years from the date of allotment.",
+      "source_url": "https://www.hdfcfund.com/explore/mutual-funds/hdfc-elss-tax-saver/direct",
+      "source_title": "HDFC ELSS Tax Saver Fund – Direct Plan (hdfcfund.com)",
+      "last_updated": "2026-12-19"
+    },
+    {
+      "id": "general:expense_ratio_definition",
+      "kind": "fact",
+      "scheme_id": "general",
+      "attribute": "expense_ratio_definition",
+      "text": "The Total Expense Ratio (TER) is the total expenses charged to a scheme expressed as an annualised percentage of its average net assets. HDFC MF publishes plan-wise TER for its schemes in its statutory TER report.",
+      "source_url": "https://www.hdfcfund.com/statutory-disclosure/total-expense-ratio-of-mutual-fund-schemes/reports",
+      "source_title": "Total Expense Ratio – HDFC Mutual Fund",
+      "last_updated": "2026-12-19"
+    }
+  ]
+}

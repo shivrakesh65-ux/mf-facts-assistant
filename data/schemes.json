@@ -1,0 +1,63 @@
+{
+  "amc": "HDFC Mutual Fund (HDFC Asset Management Company Ltd)",
+  "schemes": [
+    {
+      "id": "hdfc-large-cap",
+      "name": "HDFC Large Cap Fund",
+      "category": "Equity - Large Cap",
+      "aliases": ["large cap", "largecap", "large-cap", "hdfc top 100", "top 100"],
+      "groww_reference_url": "https://groww.in/mutual-funds/hdfc-large-cap-fund-direct-growth",
+      "official_url": "https://www.hdfcfund.com/explore/mutual-funds/hdfc-large-cap-fund/direct",
+      "kim_url": "https://files.hdfcfund.com/s3fs-public/KIM/2026-11/KIM_HDFC%20Large%20Cap%20Fund%20dated%20November%2025%2C%202026.pdf?VersionId=YAhAMZf.whs5g9ZG4tSN0BKD30VBT35L",
+      "sid_url": "https://files.hdfcfund.com/s3fs-public/SID/2026-11/SID_HDFC%20Large%20Cap%20Fund%20dated%20November%2025%2C%202026.pdf?VersionId=A4rOvjwq.l0iamXUgEUFdNgqM..AgT1h"
+    },
+    {
+      "id": "hdfc-mid-cap",
+      "name": "HDFC Mid Cap Fund",
+      "category": "Equity - Mid Cap",
+      "aliases": ["mid cap", "midcap", "mid-cap", "mid cap opportunities"],
+      "groww_reference_url": "https://groww.in/mutual-funds/hdfc-mid-cap-fund-direct-growth",
+      "official_url": "https://www.hdfcfund.com/explore/mutual-funds/hdfc-mid-cap-fund/direct",
+      "kim_url": "https://files.hdfcfund.com/s3fs-public/KIM/2026-11/KIM_HDFC%20Mid%20Cap%20Fund%20dated%20November%2025%2C%202026.pdf?VersionId=bO0q0TWuFM0bDuH0MGff4n9nB.omdmX6",
+      "sid_url": "https://files.hdfcfund.com/s3fs-public/SID/2026-11/SID_HDFC%20Mid%20Cap%20Fund%20dated%20November%2025%2C%202026.pdf?VersionId=222YJIXqA0GWpPOt0KRTbmDDXyGE2H2L"
+    },
+    {
+      "id": "hdfc-small-cap",
+      "name": "HDFC Small Cap Fund",
+      "category": "Equity - Small Cap",
+      "aliases": ["small cap", "smallcap", "small-cap"],
+      "groww_reference_url": "https://groww.in/mutual-funds/hdfc-small-cap-fund-direct-growth",
+      "official_url": "https://www.hdfcfund.com/explore/mutual-funds/hdfc-small-cap-fund/direct",
+      "kim_url": "https://files.hdfcfund.com/s3fs-public/KIM/2025-11/KIM%20-%20HDFC%20Small%20Cap%20Fund%20dated%20November%2021%2C%202025_0.pdf?VersionId=pPEndNLX7BQsCy41dKIvauo_DlRvI59A",
+      "sid_url": "https://files.hdfcfund.com/s3fs-public/SID/2025-11/SID%20-%20HDFC%20Small%20Cap%20Fund%20dated%20November%2021%2C%202025_0.pdf?VersionId=rbTT75dVxfveqoJCi245Uk3DVf_hTzal"
+    },
+    {
+      "id": "hdfc-elss",
+      "name": "HDFC ELSS Tax Saver Fund",
+      "category": "Equity - ELSS",
+      "aliases": ["elss", "tax saver", "tax saving", "taxsaver", "tax-saver", "hdfc taxsaver"],
+      "groww_reference_url": "https://groww.in/mutual-funds/hdfc-elss-tax-saver-fund-direct-plan-growth",
+      "official_url": "https://www.hdfcfund.com/explore/mutual-funds/hdfc-elss-tax-saver/direct",
+      "kim_url": "https://files.hdfcfund.com/s3fs-public/KIM/2026-11/KIM_HDFC%20ELSS%20-%20Tax%20Saver%20Fund%20dated%20November%2025%2C%202026.pdf?VersionId=jusR0.yTxErEAffHZFY1oWzaCjI.yq8x",
+      "sid_url": "https://files.hdfcfund.com/s3fs-public/SID/2026-11/SID_HDFC%20ELSS%20-%20Tax%20Saver%20Fund%20dated%20November%2025%2C%202026_0.pdf?VersionId=6x44odQQXE1iqKM4n3HKyrS1ZMVNVbqi"
+    },
+    {
+      "id": "hdfc-gold-fof",
+      "name": "HDFC Gold ETF Fund of Fund",
+      "category": "Fund of Funds - Gold",
+      "aliases": ["gold", "gold etf", "gold fof", "gold fund", "fund of fund", "fof"],
+      "groww_reference_url": "https://groww.in/mutual-funds/hdfc-gold-etf-fund-of-fund-direct-plan-growth",
+      "official_url": "https://www.hdfcfund.com/explore/mutual-funds/hdfc-gold-etf-fund-fund/direct",
+      "kim_url": "https://files.hdfcfund.com/s3fs-public/KIM/2026-11/KIM_HDFC%20Gold%20ETF%20Fund%20of%20Fund%20dated%20November%2025%2C%202026.pdf?VersionId=7UW93l5ajdvaXaBrh3FCOcjhN99r.PYX",
+      "sid_url": "https://files.hdfcfund.com/s3fs-public/SID/2026-11/SID_HDFC%20Gold%20ETF%20Fund%20of%20Fund%20dated%20November%2025%2C%202026.pdf?VersionId=Ik9MGYmX5l0BLboKj4IM3G88GVkVEI8x"
+    }
+  ],
+  "general_links": {
+    "factsheet": "https://www.hdfcfund.com/investor-services/factsheets",
+    "ter_report": "https://www.hdfcfund.com/statutory-disclosure/total-expense-ratio-of-mutual-fund-schemes/reports",
+    "request_statement": "https://www.hdfcfund.com/information/request-statement",
+    "amfi_investor": "https://www.amfiindia.com/investor",
+    "amfi_riskometer": "https://www.amfiindia.com/online-center/risk-o-meter",
+    "sebi_investor": "https://investor.sebi.gov.in/"
+  }
+}

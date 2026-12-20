@@ -1,0 +1,137 @@
+{
+  "allowed_domains": [
+    "hdfcfund.com",
+    "files.hdfcfund.com",
+    "amfiindia.com",
+    "sebi.gov.in",
+    "investor.sebi.gov.in"
+  ],
+  "sources": [
+    {
+      "scheme_id": "hdfc-large-cap",
+      "doc_type": "scheme_page",
+      "url": "https://www.hdfcfund.com/explore/mutual-funds/hdfc-large-cap-fund/direct",
+      "title": "SCHEME PAGE \u2013 HDFC Large Cap Fund"
+    },
+    {
+      "scheme_id": "hdfc-large-cap",
+      "doc_type": "kim",
+      "url": "https://files.hdfcfund.com/s3fs-public/KIM/2026-11/KIM_HDFC%20Large%20Cap%20Fund%20dated%20November%2025%2C%202026.pdf?VersionId=YAhAMZf.whs5g9ZG4tSN0BKD30VBT35L",
+      "title": "KIM \u2013 HDFC Large Cap Fund"
+    },
+    {
+      "scheme_id": "hdfc-large-cap",
+      "doc_type": "sid",
+      "url": "https://files.hdfcfund.com/s3fs-public/SID/2026-11/SID_HDFC%20Large%20Cap%20Fund%20dated%20November%2025%2C%202026.pdf?VersionId=A4rOvjwq.l0iamXUgEUFdNgqM..AgT1h",
+      "title": "SID \u2013 HDFC Large Cap Fund"
+    },
+    {
+      "scheme_id": "hdfc-mid-cap",
+      "doc_type": "scheme_page",
+      "url": "https://www.hdfcfund.com/explore/mutual-funds/hdfc-mid-cap-fund/direct",
+      "title": "SCHEME PAGE \u2013 HDFC Mid Cap Fund"
+    },
+    {
+      "scheme_id": "hdfc-mid-cap",
+      "doc_type": "kim",
+      "url": "https://files.hdfcfund.com/s3fs-public/KIM/2026-11/KIM_HDFC%20Mid%20Cap%20Fund%20dated%20November%2025%2C%202026.pdf?VersionId=bO0q0TWuFM0bDuH0MGff4n9nB.omdmX6",
+      "title": "KIM \u2013 HDFC Mid Cap Fund"
+    },
+    {
+      "scheme_id": "hdfc-mid-cap",
+      "doc_type": "sid",
+      "url": "https://files.hdfcfund.com/s3fs-public/SID/2026-11/SID_HDFC%20Mid%20Cap%20Fund%20dated%20November%2025%2C%202026.pdf?VersionId=222YJIXqA0GWpPOt0KRTbmDDXyGE2H2L",
+      "title": "SID \u2013 HDFC Mid Cap Fund"
+    },
+    {
+      "scheme_id": "hdfc-small-cap",
+      "doc_type": "scheme_page",
+      "url": "https://www.hdfcfund.com/explore/mutual-funds/hdfc-small-cap-fund/direct",
+      "title": "SCHEME PAGE \u2013 HDFC Small Cap Fund"
+    },
+    {
+      "scheme_id": "hdfc-small-cap",
+      "doc_type": "kim",
+      "url": "https://files.hdfcfund.com/s3fs-public/KIM/2025-11/KIM%20-%20HDFC%20Small%20Cap%20Fund%20dated%20November%2021%2C%202025_0.pdf?VersionId=pPEndNLX7BQsCy41dKIvauo_DlRvI59A",
+      "title": "KIM \u2013 HDFC Small Cap Fund"
+    },
+    {
+      "scheme_id": "hdfc-small-cap",
+      "doc_type": "sid",
+      "url": "https://files.hdfcfund.com/s3fs-public/SID/2025-11/SID%20-%20HDFC%20Small%20Cap%20Fund%20dated%20November%2021%2C%202025_0.pdf?VersionId=rbTT75dVxfveqoJCi245Uk3DVf_hTzal",
+      "title": "SID \u2013 HDFC Small Cap Fund"
+    },
+    {
+      "scheme_id": "hdfc-elss",
+      "doc_type": "scheme_page",
+      "url": "https://www.hdfcfund.com/explore/mutual-funds/hdfc-elss-tax-saver/direct",
+      "title": "SCHEME PAGE \u2013 HDFC ELSS Tax Saver Fund"
+    },
+    {
+      "scheme_id": "hdfc-elss",
+      "doc_type": "kim",
+      "url": "https://files.hdfcfund.com/s3fs-public/KIM/2026-11/KIM_HDFC%20ELSS%20-%20Tax%20Saver%20Fund%20dated%20November%2025%2C%202026.pdf?VersionId=jusR0.yTxErEAffHZFY1oWzaCjI.yq8x",
+      "title": "KIM \u2013 HDFC ELSS Tax Saver Fund"
+    },
+    {
+      "scheme_id": "hdfc-elss",
+      "doc_type": "sid",
+      "url": "https://files.hdfcfund.com/s3fs-public/SID/2026-11/SID_HDFC%20ELSS%20-%20Tax%20Saver%20Fund%20dated%20November%2025%2C%202026_0.pdf?VersionId=6x44odQQXE1iqKM4n3HKyrS1ZMVNVbqi",
+      "title": "SID \u2013 HDFC ELSS Tax Saver Fund"
+    },
+    {
+      "scheme_id": "hdfc-gold-fof",
+      "doc_type": "scheme_page",
+      "url": "https://www.hdfcfund.com/explore/mutual-funds/hdfc-gold-etf-fund-fund/direct",
+      "title": "SCHEME PAGE \u2013 HDFC Gold ETF Fund of Fund"
+    },
+    {
+      "scheme_id": "hdfc-gold-fof",
+      "doc_type": "kim",
+      "url": "https://files.hdfcfund.com/s3fs-public/KIM/2026-11/KIM_HDFC%20Gold%20ETF%20Fund%20of%20Fund%20dated%20November%2025%2C%202026.pdf?VersionId=7UW93l5ajdvaXaBrh3FCOcjhN99r.PYX",
+      "title": "KIM \u2013 HDFC Gold ETF Fund of Fund"
+    },
+    {
+      "scheme_id": "hdfc-gold-fof",
+      "doc_type": "sid",
+      "url": "https://files.hdfcfund.com/s3fs-public/SID/2026-11/SID_HDFC%20Gold%20ETF%20Fund%20of%20Fund%20dated%20November%2025%2C%202026.pdf?VersionId=Ik9MGYmX5l0BLboKj4IM3G88GVkVEI8x",
+      "title": "SID \u2013 HDFC Gold ETF Fund of Fund"
+    },
+    {
+      "scheme_id": "general",
+      "doc_type": "request_statement",
+      "url": "https://www.hdfcfund.com/information/request-statement",
+      "title": "Request Statement"
+    },
+    {
+      "scheme_id": "general",
+      "doc_type": "ter_report",
+      "url": "https://www.hdfcfund.com/statutory-disclosure/total-expense-ratio-of-mutual-fund-schemes/reports",
+      "title": "Ter Report"
+    },
+    {
+      "scheme_id": "general",
+      "doc_type": "factsheet",
+      "url": "https://www.hdfcfund.com/investor-services/factsheets",
+      "title": "Factsheet"
+    },
+    {
+      "scheme_id": "general",
+      "doc_type": "amfi_riskometer",
+      "url": "https://www.amfiindia.com/online-center/risk-o-meter",
+      "title": "Amfi Riskometer"
+    },
+    {
+      "scheme_id": "general",
+      "doc_type": "amfi_investor",
+      "url": "https://www.amfiindia.com/investor",
+      "title": "Amfi Investor"
+    },
+    {
+      "scheme_id": "general",
+      "doc_type": "sebi_investor",
+      "url": "https://investor.sebi.gov.in/",
+      "title": "Sebi Investor"
+    }
+  ]
+}
